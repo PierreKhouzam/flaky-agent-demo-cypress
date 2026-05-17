@@ -9,5 +9,9 @@ export default defineConfig({
     screenshotOnRunFailure: false,
     defaultCommandTimeout: 4000,
     pageLoadTimeout: 10000,
+    reporter: 'json',
+    reporterOptions: {
+      output: 'reports/test-results.json',
+    },
   },
 });
