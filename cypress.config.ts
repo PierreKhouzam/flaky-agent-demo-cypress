@@ -9,9 +9,14 @@ export default defineConfig({
     screenshotOnRunFailure: false,
     defaultCommandTimeout: 4000,
     pageLoadTimeout: 10000,
-    reporter: 'json',
+    reporter: 'mochawesome',
     reporterOptions: {
-      output: 'reports/test-results.json',
+      reportDir: 'reports',
+      reportFilename: 'test-results',
+      overwrite: true,
+      html: false,
+      json: true,
+      quiet: true,
     },
   },
 });
